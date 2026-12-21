@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Iman P. Howard 👋
 
-<!--
-**imanphoward/imanphoward** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I sit at the intersection of **Customer Experience Operations, No-Code AI Automation, and Audio Production**. 
 
-Here are some ideas to get you started:
+- 🎧 **Currently:** Pursuing a B.A. in Interdisciplinary Music Studies at **Berklee Online** & running **Gemini Moon by Iman LLC**
+- ⚙️ **Building:** Automated support triage workflows, QA rubrics, and human-in-the-loop AI systems
+- 🛠️ **Tools:** Make.com · Airtable · Google AI Studio · Gorgias · Zendesk · Logic Pro · MuseScore · Google Analytics
+- 🌐 **Portfolio:** [sites.google.com/view/imanh2](https://sites.google.com/view/imanh2/)
+- 💼 **LinkedIn:** [linkedin.com/in/imanh](https://www.linkedin.com/in/imanh)
+- 📫 **Contact:** imanhoward19@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Project
+**Resonance Audio Helpdesk (AI Support Triage Prototype)**  
+A 50-ticket automated support triage workflow built with **Make.com, Airtable, and Google AI Studio** to categorize incoming inquiries, draft empathetic written replies, and flag high-priority escalations with confidence scoring.
